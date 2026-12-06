@@ -1,0 +1,6 @@
+streamlit>=1.32,<2.0
+torch>=2.1
+transformers>=4.36,<5.0
+textattack>=0.3.10
+sentence-transformers>=3.0,<6.0
+pandas>=2.0
