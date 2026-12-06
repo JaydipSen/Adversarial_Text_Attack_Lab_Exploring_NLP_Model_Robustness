@@ -1,0 +1,2 @@
+# Adversarial_Text_Attack_Lab_Exploring_NLP_Model_Robustness.
+An interactive Streamlit application for exploring adversarial text attacks on transformer-based sentiment classification. Implements PWWS, TextFooler, and BAE to demonstrate how subtle text modifications can alter model predictions. Features prediction comparisons, confidence visualizations, and hands-on experimentation with NLP model robustness.
